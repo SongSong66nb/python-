@@ -1,0 +1,27 @@
+# 对字符串求长度
+s = "Hello World!"
+print(len(s))
+
+
+
+# 通过索引获取单个字符
+print(s[0])
+print(s[11])
+
+
+# 布尔类型
+b1=True
+b2=False
+print(b1)
+print(b2)
+
+
+# 空值类型
+n = None
+print(n)
+
+# type函数
+print(type(s))
+print(type(b1))
+print(type(n))
+print(type(1.0 ))
